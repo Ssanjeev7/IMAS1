@@ -7,12 +7,10 @@
         <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
         <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
         <script type="text/javascript">
-           
         </script>
         <form name="frm" method="post" action="">
             <center>
                 <h1>Indicators - Rest of India "Booth Monitoring"  
-    
                 <h2>Select NID / SNID Round </h2>
                 By : <select name="by" id="by" size="1" required >
                 <option value="country">COUNTRY</option>	
@@ -83,7 +81,6 @@
         }
 
         $query = "SELECT $gr_by,ROUND,
-		
 		COUNT(*) AS `Total Booth Monitored`,
 		
 		SUM(`N_TEAM_MEMB_FW`) AS `No of Team Members found working`,
@@ -163,4 +160,5 @@
         mysqli_close($con);
 
     }
+
 ?>
